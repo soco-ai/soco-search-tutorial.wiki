@@ -1,3 +1,8 @@
+# 快速上手
+
+* [安装](https://github.com/soco-ai/soco-search-tutorial/wiki/%E5%AE%89%E8%A3%85)
+* [系统架构](#系统架构)
+* [实例操作](https://github.com/soco-ai/soco-search-tutorial/wiki/%E5%88%9B%E5%BB%BA%E7%B4%A2%E5%BC%95%E5%AE%9E%E4%BE%8B%E6%93%8D%E4%BD%9C)
 # Dashboard 仪表盘
 * [数据集（Data Collection）](https://github.com/soco-ai/soco-search/wiki/%E4%BB%AA%E8%A1%A8%E7%9B%98%E6%95%B0%E6%8D%AE%E9%9B%86%EF%BC%88Dashboard-Data-Collection%EF%BC%89)
 * [映射（Mapping）](https://github.com/soco-ai/soco-search/wiki/%E4%BB%AA%E8%A1%A8%E7%9B%98%E6%98%A0%E5%B0%84%EF%BC%88Dashboard-Mapping%EF%BC%89)
