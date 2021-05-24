@@ -14,6 +14,6 @@ SOCO Search是一种高度灵活且快速的搜索引擎。它支持使用具有
 * [人工训练（Human in the Loop）](https://github.com/soco-ai/soco-search/wiki/%E4%BB%AA%E8%A1%A8%E7%9B%98%E4%BA%BA%E5%B7%A5%E8%AE%AD%E7%BB%83%EF%BC%88Dashboard-HITL%EF%BC%89)
 * [监视器（Monitor）](https://github.com/soco-ai/soco-search/wiki/Dashboard-Monitor)
 ## 其他资源
-* [English Version](https://github.com/soco-ai/soco-search/wiki)
 * [API总览](https://documenter.getpostman.com/view/3581269/TWDZHw2g?version=latest#377a6328-2b50-4071-a3c7-4e18c044d93b)
 * [R2Base介绍](https://github.com/soco-ai/R2Base/wiki/R2Base-%E4%B8%AD%E6%96%87)
+* [English Version](https://github.com/soco-ai/soco-search/wiki)
