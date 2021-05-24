@@ -8,7 +8,7 @@ SOCO Search是一种高度灵活且快速的搜索引擎。它支持使用具有
 * [映射](https://github.com/soco-ai/soco-search/wiki/%E6%98%A0%E5%B0%84)
 * [仪表盘（Dashbaord）](https://github.com/soco-ai/soco-search/wiki/%E4%BB%AA%E8%A1%A8%E7%9B%98%E6%80%BB%E8%A7%88%EF%BC%88Dashboard-Overview%EF%BC%89)
 * [API总览](https://documenter.getpostman.com/view/3581269/TWDZHw2g?version=latest#377a6328-2b50-4071-a3c7-4e18c044d93b)
-* [R2Base](https://github.com/soco-ai/R2Base/wiki/R2Base-%E4%B8%AD%E6%96%87)
+* [R2Base介绍](https://github.com/soco-ai/R2Base/wiki/R2Base-%E4%B8%AD%E6%96%87)
 
 ## 其他语言
 * [English](https://github.com/soco-ai/soco-search/wiki)
