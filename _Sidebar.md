@@ -1,4 +1,4 @@
-# [主页](#Home)
+# [主页](https://github.com/soco-ai/soco-search-tutorial/wiki)
 # 快速上手
 
 * [安装](https://github.com/soco-ai/soco-search-tutorial/wiki/%E5%AE%89%E8%A3%85)
