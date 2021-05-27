@@ -1,5 +1,5 @@
 您可以在“数据收集页面”中查看和管理数据。目前，我们仅支持通过API添加数据，将来我们将支持直接从仪表板添加数据。
-* [数据主页](https://github.com/soco-ai/soco-search/wiki/%E4%BB%AA%E8%A1%A8%E7%9B%98%E6%95%B0%E6%8D%AE%E9%9B%86%EF%BC%88Dashboard-Data-Collection%EF%BC%89#%E6%95%B0%E6%8D%AE%E4%B8%BB%E9%A1%B5)
+* [数据主页](#数据主页)
 * [创建数据集](https://github.com/soco-ai/soco-search/wiki/%E4%BB%AA%E8%A1%A8%E7%9B%98%E6%95%B0%E6%8D%AE%E9%9B%86%EF%BC%88Dashboard-Data-Collection%EF%BC%89#%E5%88%9B%E5%BB%BA%E6%95%B0%E6%8D%AE%E9%9B%86)
 * [查看数据集详情](https://github.com/soco-ai/soco-search/wiki/%E4%BB%AA%E8%A1%A8%E7%9B%98%E6%95%B0%E6%8D%AE%E9%9B%86%EF%BC%88Dashboard-Data-Collection%EF%BC%89#%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86%E8%AF%A6%E7%BB%86%E4%BF%A1%E6%81%AF)
 * [查看与本数据集相关的索引](https://github.com/soco-ai/soco-search/wiki/%E4%BB%AA%E8%A1%A8%E7%9B%98%E6%95%B0%E6%8D%AE%E9%9B%86%EF%BC%88Dashboard-Data-Collection%EF%BC%89#%E6%9F%A5%E7%9C%8B%E4%B8%8E%E6%9C%AC%E6%95%B0%E6%8D%AE%E9%9B%86%E7%9B%B8%E5%85%B3%E7%9A%84%E7%B4%A2%E5%BC%95)
