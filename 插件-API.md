@@ -56,4 +56,4 @@ API 应处理此输入格式并按如下方式返回：
 
 `Header` API的Header（如果适用）
 
-`Example Input ` 用于测试 API 是否有效的示例输入
+`Example Input`  用于测试 API 是否有效的示例输入
