@@ -7,7 +7,7 @@ SOCO Search是一种高度灵活且快速的搜索引擎。它支持使用具有
 * [系统架构](#系统架构)
 * [实例操作](https://github.com/soco-ai/soco-search-tutorial/wiki/%E5%88%9B%E5%BB%BA%E7%B4%A2%E5%BC%95%E5%AE%9E%E4%BE%8B%E6%93%8D%E4%BD%9C)
 ## 系统介绍
-* 映射
+* [映射](https://github.com/soco-ai/soco-search-tutorial/wiki/%E6%98%A0%E5%B0%84%EF%BC%88Mapping%EF%BC%89)
 * 映射示例
 * 插件
 * 插件 API
