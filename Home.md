@@ -12,7 +12,7 @@ SOCO Search是一种高度灵活且快速的搜索引擎。它支持使用具有
 * [索引 （Index）](https://github.com/soco-ai/soco-search-tutorial/wiki/%E4%BB%AA%E8%A1%A8%E7%9B%98%E7%B4%A2%E5%BC%95%EF%BC%88Dashboard-Index%EF%BC%89)
 * [状态（Status）](https://github.com/soco-ai/soco-search-tutorial/wiki/%E7%8A%B6%E6%80%81%EF%BC%88Status%EF%BC%89)
 * [插件 （Plugin）](https://github.com/soco-ai/soco-search-tutorial/wiki/%E4%BB%AA%E8%A1%A8%E7%9B%98%E5%B7%A5%E5%85%B7-(Dashboard-Add-Ons))
-* [人工训练（Human in the Loop）](https://github.com/soco-ai/soco-search/wiki/%E4%BB%AA%E8%A1%A8%E7%9B%98%E4%BA%BA%E5%B7%A5%E8%AE%AD%E7%BB%83%EF%BC%88Dashboard-HITL%EF%BC%89)
+* [人工训练（Human in the Loop）](https://github.com/soco-ai/soco-search-tutorial/wiki/%E4%BB%AA%E8%A1%A8%E7%9B%98%E4%BA%BA%E5%B7%A5%E8%AE%AD%E7%BB%83%EF%BC%88Dashboard-HITL%EF%BC%89)
 * [监视器（Monitor）](https://github.com/soco-ai/soco-search/wiki/Dashboard-Monitor)
 ## 其他资源
 * [API文档](https://github.com/soco-ai/soco-search-tutorial/wiki/API-%E6%96%87%E6%A1%A3)
