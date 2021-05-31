@@ -1,10 +1,12 @@
-Plugin APIs allow you to add any additional meta-information when indexing. You can create and modify your plugins on your Dashboard on the Plugin Page and connect to the endpoint. 
+插件API 允许您在索引时添加任何其他元信息。您可以在插件页面的Dashbaord上创建和修改插件并连接到端点(endpoint)。
 
-## Create the API endpoint
-First, you need to create the API endpoint. We support the POST method using the RESTful API and the GRPC method. When Soco-search index documents, we call the API endpoint that a user defined via the UI.  
+## 创建 API 端点
+首先，您需要创建 API 端点 我们支持使用 **RESTful API** 和 **GRPC**方法的 `POST`方法。当 Soco-search 索引文档时，我们调用用户通过UI定义的API端点。
 
 ### POST method
-The API should listen the Post method with specific body. We process data batch-by-batch, so the api body should accept the batch input. Here is an example input body. the "data" field has a list of dictionaries with "value" and "configs". 
+API应该监听具有特定主体的 `Post` 方法. 我们一般使用批处理处理数据，因此 API 主体应该接受批输入。
+
+这是一个示例输入体。 “数据（data）”字段有一个包含“值(value)”和“配置(config)”的字典列表:
 
 ```
 {
@@ -19,7 +21,8 @@ The API should listen the Post method with specific body. We process data batch-
   ]
 }
 ```
-The API should process this input format and return as the follows:
+
+API 应处理此输入格式并按如下方式返回：
 ```
 {
   "resp": [
@@ -33,31 +36,24 @@ The API should process this input format and return as the follows:
   ]
 }
 ```
-the return should contain "resp" with a list with specific type that defined in the mappings. The example above shows when type is term_score. 
+返回应包含“resp”和一个列表，该列表具有在映射中定义的特定类型。上面的示例显示了 type 为 term_score 的情况。
 
 
 
-## Create New Plugin in the UI
+## 在界面上创建新的插件
+要创建新插件，只需单击创建新插件按钮，然后输入插件名称。
 
-To create a new plugin, simply click on the create new plugin button and then enter the name of the plugin.
 
-After the plugin is created, you will be directed to the plugin details page. You can then add information about this plugin. All the information you entered will be saved automatically once you exit the input section.
+创建插件后，您将被定向到插件详细信息页面。然后，您可以添加有关此插件的信息。退出输入部分后，您输入的所有信息将自动保存。
 
-### Description： 
+`Description`   您可以为您的插件创建描述，以帮助您了解此插件的用途。
 
-You can create a description for your plugin to help you understand what this plugin is for. 
+ `Url` API 端点 Url
 
-### Url: 
-The api endpoint url
+`Method`  支持“POST”和“GRPC”
 
-### Method: 
-We support "POST" and "GRPC"
+`Type`  插件的输出数据类型
 
-### Type: 
-the output data type from plugins
+`Header` API的Header（如果适用）
 
-### Header: 
-The api header if applicable
-
-### Example Input: 
-an example input to test if the api works
+`Example Input ` 用于测试 API 是否有效的示例输入
