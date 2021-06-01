@@ -1,7 +1,7 @@
 # 映射（Mapping）
 
 映射是定义文档及其包含的字段的存储和索引方式的过程。
-在插入数据时，需要定义源字段（source field）和目标字段(target field)。映射由一个或几个源字段组成，一个源字段包含多个目标字段。
+在插入数据时，需要定义源字段（source field）和目标字段(target field)。映射由一个或几个源字段组成，一个源字段可以包含一个或多个目标字段。
 
 ## 源字段(Source Field)
 source field即为输入数据的字段。每个source field都有一个source field name，以及一个或多个target field
