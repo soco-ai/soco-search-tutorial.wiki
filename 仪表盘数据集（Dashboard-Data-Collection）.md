@@ -6,7 +6,7 @@
 
 
 ## 数据主页
-数据收集列表将显示在数据主页上，您可以查看收集名称，上次更新时间以及每个数据收集内的数据编号。
+数据收集列表将显示在数据主页上，您可以查看收集名称，上次更新时间以及每个数据收集内的数据数量。
 ![Data Collection](https://github.com/soco-ai/soco-search/blob/main/WikiResource/Data%20Page/Data%20Page%20Home.png)
 
 ## 创建数据集
