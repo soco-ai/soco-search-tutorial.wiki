@@ -15,6 +15,20 @@
 创建插件后，您将被定向到插件详细信息页面。然后，您可以添加有关此插件的信息。退出输入部分后，您输入的所有信息将自动保存，您也可以点击保存按钮手动进行保存
 ![](https://github.com/soco-ai/soco-search-tutorial/blob/main/Tutorial%20Images/Dashboard%20AddOn%20Plugin%20Overview.png)
 
+### 插件信息描述
+`Description`   您可以为您的插件创建描述，以帮助您了解此插件的用途。
+
+ `Url` API 端点 Url
+
+`Method`  支持“POST”和“GRPC”
+
+`Type`  插件的输出数据类型
+
+`Header` API的Header（如果适用）
+
+`Example Input`  用于测试 API 是否有效的示例输入
+
+
 ## 测试插件
 您可以在测试界面上测试您的插件。只需在插件的界面下切换到测试界面即可进行测试。输入的例子请参考您在创建插件时所设的示例样式。
 ![](https://github.com/soco-ai/soco-search-tutorial/blob/main/Tutorial%20Images/Dashboard%20AddOn%20Plugin%20Test.png)
