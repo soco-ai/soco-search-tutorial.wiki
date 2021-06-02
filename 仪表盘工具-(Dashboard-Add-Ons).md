@@ -20,3 +20,4 @@
 ## 编码器状态
 您可以通过Add-Ons目录的二级菜单下的Encoder按钮进入到编码器界面，如图所示。
 您可以在此查看编码器的名称和可用状态。
+![Encoder](https://github.com/soco-ai/soco-search-tutorial/blob/main/Tutorial%20Images/Dashboard%20AddOn%20Encoder.png)
