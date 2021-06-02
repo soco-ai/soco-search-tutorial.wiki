@@ -17,6 +17,7 @@
 ## 查看单个索引状态
 当您完成Reindex操作后，系统将在后台处理数据，您可以在Overview界面上查看索引的状态
 如图所示，您可以查看上一次index操作的信息，目前正在处理的reindex状态，以及处理好的索引数据文件的范例(哪怕索引没有完全完成，您也可以查看已经处理好的索引部分的链接）
+![](https://github.com/soco-ai/soco-search-tutorial/blob/main/Tutorial%20Images/Dashboard%20Index%20Individual%20Status.png)
 
 ## 查看索引历史
 您可以在History页面查看索引的历史
