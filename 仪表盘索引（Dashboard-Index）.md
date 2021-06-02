@@ -7,6 +7,7 @@
 
 ## 创建新索引
 在创建索引前，您必须先创建[映射信息](#https://github.com/soco-ai/soco-search-tutorial/wiki/%E4%BB%AA%E8%A1%A8%E7%9B%98%E6%98%A0%E5%B0%84%EF%BC%88Dashboard-Mapping%EF%BC%89), 在index→ Home界面下，点击“New Index”按钮创建一个新的索引
+![](https://github.com/soco-ai/soco-search-tutorial/blob/main/Tutorial%20Images/Dashboard%20Index%20New%20Index.png)
 
 * 索引ID（Index Id）：创建索引后无法更改。它必须是小写字符或数字的组合。
 * 映射设置(Mapping Settings)：在下拉列表中选择现有映射之一，您可以在下方预览和修改您的映射。
