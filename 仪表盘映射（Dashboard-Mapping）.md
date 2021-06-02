@@ -12,6 +12,3 @@
 
 SOCO每10秒会自动保存一次您的改动，您也可以点击save按钮来保存您的改动。
 ![switch method](https://github.com/soco-ai/soco-search/blob/main/WikiResource/switch_method.gif)
-
-您可以使用编辑按钮改动映射的名称
-![change mapping name](https://github.com/soco-ai/soco-search/blob/main/WikiResource/change%20mapping%20name.gif)
