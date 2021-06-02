@@ -17,6 +17,7 @@
 
 ## 测试插件
 您可以在测试界面上测试您的插件。只需在插件的界面下切换到测试界面即可进行测试。输入的例子请参考您在创建插件时所设的示例样式。
+![](https://github.com/soco-ai/soco-search-tutorial/blob/main/Tutorial%20Images/Dashboard%20AddOn%20Plugin%20Test.png)
 
 
 ## 编码器状态
