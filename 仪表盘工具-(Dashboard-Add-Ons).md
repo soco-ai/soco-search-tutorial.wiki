@@ -20,7 +20,7 @@
 
  `Url` API 端点 Url
 
-`Method`  支持“POST”和“GRPC”
+`Method`  我们目前支持“POST”和“GRPC”
 
 `Type`  插件的输出数据类型
 
