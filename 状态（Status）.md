@@ -14,3 +14,4 @@
 ## 节点状态
 您可以在Index → Node Status下查看节点的状态
 如图所示，第一个部分为所有节点的状态，您可以在下拉菜单里面选择想要查看的节点服务器名称，其他三个部分依次为选择的节点服务器的磁盘使用情况，处理器系统状况，以及索引的统计
+![](https://github.com/soco-ai/soco-search-tutorial/blob/main/Tutorial%20Images/Dashboard%20Node%20Status.png)
