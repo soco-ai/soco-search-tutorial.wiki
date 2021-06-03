@@ -3,9 +3,11 @@
 
 * [安装](https://github.com/soco-ai/soco-search-tutorial/wiki/%E5%AE%89%E8%A3%85)
 * [系统架构](https://github.com/soco-ai/soco-search-tutorial/wiki/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84)
-* [【教程】创建文本索引](https://github.com/soco-ai/soco-search-tutorial/wiki/%E5%88%9B%E5%BB%BA%E7%B4%A2%E5%BC%95%E5%AE%9E%E4%BE%8B%E6%93%8D%E4%BD%9C)
-* [【教程】创建图片索引](https://github.com/soco-ai/soco-search-tutorial/wiki/%E5%88%9B%E5%BB%BA%E5%9B%BE%E7%89%87%E7%B4%A2%E5%BC%95)
-* [【教程】创建图片索引](https://github.com/soco-ai/soco-search-tutorial/wiki/%E5%88%9B%E5%BB%BA%E8%A7%86%E9%A2%91%E7%B4%A2%E5%BC%95)
+
+# 实例教程
+* [创建文本索引](https://github.com/soco-ai/soco-search-tutorial/wiki/%E5%88%9B%E5%BB%BA%E7%B4%A2%E5%BC%95%E5%AE%9E%E4%BE%8B%E6%93%8D%E4%BD%9C)
+* [创建图片索引](https://github.com/soco-ai/soco-search-tutorial/wiki/%E5%88%9B%E5%BB%BA%E5%9B%BE%E7%89%87%E7%B4%A2%E5%BC%95)
+* [创建图片索引](https://github.com/soco-ai/soco-search-tutorial/wiki/%E5%88%9B%E5%BB%BA%E8%A7%86%E9%A2%91%E7%B4%A2%E5%BC%95)
 
 # 数据管理
 * [映射](https://github.com/soco-ai/soco-search-tutorial/wiki/%E6%98%A0%E5%B0%84%EF%BC%88Mapping%EF%BC%89)
