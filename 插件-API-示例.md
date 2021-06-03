@@ -34,3 +34,4 @@ GRPC 通常作为构建索引时的插件，当 Soco-search 索引文档时，�
   ]
 }
 ```
+处理输入数据后，API 必须返回“resp”（response，回复的简写），它也是一个列表类型，并且列表中的每一项都必须与索引映射中定义的类型相同。 下面的返回类型示例是[term_score类型](https://github.com/soco-ai/soco-search-tutorial/wiki/%E6%98%A0%E5%B0%84%EF%BC%88Mapping%EF%BC%89#term-score)：
