@@ -48,3 +48,56 @@ GRPC 通常作为构建索引时的插件，当 Soco-search 索引文档时，�
   ]
 }
 ```
+
+## GRPC 插件的示例
+请参考[这里](https://github.com/soco-ai/soco-plugins/tree/main/soco_grpc)的代码,如下部分即为构建 GRPC 插件的重要文件：
+```
+    soco_grpc
+    ├── model.py                   # When adding thew new plugins, change this file
+    └── server.py                  # the GRPC server to make the endpoint 
+```
+在制作插件API时，首先我们需要修改'model.py'。 在model.py中，需要做的是定义ClassName并实现“plugin_method方法”（见下面第12行）
+```python
+1 class ClassName(plugins_pb2_grpc.PluginsServicer):
+2    def __init__(self):
+3        pass
+4    def plugin(self, request, context) -> plugins_pb2.Output:
+5        batch = []
+6        for key in request.body:
+7            data = request.body[key]
+8            data_list = data.list_value
+9            for item in data_list.values:
+10                batch.append(json.loads(item))
+11        
+12        resp = plugin_method(batch) # 
+13        return plugins_pb2.Output(resp=json.dumps(resp))
+```
+修改model.py后，在server.py的第22行可以看到如下代码，请将ClassName修改为model.py中定义的类名
+```python
+22    plugins_pb2_grpc.add_PluginsServicer_to_server(ClassName(), server)
+```
+
+完成后，我们可以运行 GRPC 服务器并对其进行测试。
+1. 运行服务器
+```commandline
+python soco_grpc/server.py
+```
+2. 运行 grpc_test.py
+```commandline
+python soco_grpc/grpc_test.py
+```
+如果您可以与 grpc_test 和服务器通信，则可以使用“Dockerfile”构建 docker 镜像
+
+## RESTful API  插件的示例
+请参考[这里](https://github.com/soco-ai/soco-plugins/tree/main/server)的代码。如下为构建 RESTful API 插件的重要文件。
+```
+    server
+    └── app                  
+        └── server                  
+            ├── models                   
+            └── routers                   
+                └── routers                 
+                    └── query_encoder.py    # define the endpoint 
+                └── app.py                  # define the router
+            
+```
