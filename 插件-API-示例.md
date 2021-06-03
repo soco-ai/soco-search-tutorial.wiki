@@ -9,8 +9,8 @@
 
 我们可以构建这个复杂的流程作为插件，并 soco-search 中注册插件以备后用。
 
-## 如何创建Plugin API
-当 Soco-search 索引文档时，我们调用用户通过 UI 定义的 API 端点。SOCO 支持使用 RESTful API 和 GRPC 的 POST 方法
+## Plugin的类型
+SOCO 支持使用 RESTful API 和 GRPC 的 POST 方法
 
 ### RESTful API 
 我们推荐使用RESTful API 作为Query的插件。例如，为了从图像中搜索图像或视频，我们需要使用图像编码器对图像进行编码。 如果我们将图像编码器注册为查询插件，我们可以使用此查询插件对图像进行编码以进行图像搜索
@@ -18,4 +18,19 @@
 ### GRPC
 GRPC 通常作为构建索引时的插件，当 Soco-search 索引文档时，我们会调用用户通过 UI 定义的 GRPC 端点。 
 
-为了为 Plugin API 构建 GRPC 或 RESTful API 端点，我们需要特定的输入和输出格式：这是输入格式的示例。 它应该有一个列表类型的“数据”字段，列表的每个项目都应该有“值”（“配置”是可选的）
+## 如何创建Plugin API
+为了给 Plugin API 构建 GRPC 或 RESTful API 端点，我们需要特定的输入和输出格式， 以下为输入格式的示例。 它应该有一个列表类型的“数据（data）”字段，且列表的每个项目都应该有“值（value）”（“配置”是可选的）
+
+```
+{
+  "data": [
+    {
+      "value": "say hello", "configs":{"lang":"en"}
+    },
+    {
+      "value": "say hi", "configs":{"lang":"en"}
+    },
+    .......
+  ]
+}
+```
