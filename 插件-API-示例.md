@@ -2,7 +2,7 @@
 * [plugin的使用流程](#plugin的使用流程)
 * [如何创建plugin-api端点](#如何创建plugin-api端点)
 # 什么是插件（Plugins）
-插件 API 允许您在索引时添加任何其他元信息。 您可以在插件页面的仪表板上创建和修改插件并连接到端点。 使用插件 API，可以对数据进行编码、转换和转换。 SOCO 支持使用 RESTful API 和 GRPC 的 POST 方法
+插件 API 允许您在索引时添加任何其他元信息。 您可以在插件页面的仪表板上创建和修改插件并连接到端点。 使用插件 API，可以对数据进行编码、转换和转换。 SOCO 支持使用 [RESTful API](#RESTful-API) 和 [GRPC](#GRPC) 的 POST 方法
 
 ## GRPC
 GRPC 通常作为构建索引时的插件，当 Soco-search 索引文档时，我们会调用用户通过 UI 定义的 GRPC 端点。
