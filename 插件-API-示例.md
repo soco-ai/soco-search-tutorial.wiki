@@ -101,3 +101,16 @@ python soco_grpc/grpc_test.py
                 └── app.py                  # define the router
             
 ```
+您需要添加路由器并定义如下函数（请查看 query_encoder.py）：
+```python
+@router.post("/{end_point}", name="image_encode")
+def encode(x: PluginIn = Body(...)) :
+    x = jsonable_encoder(x)
+    docs = [{"url":z["value"] for z in x["data"]}]
+    result = enc.encode(docs, params)
+    return PluginOut(resp=result)
+```
+定义端点后，您可以在以下内容中包含路由器（请查看 app.py）
+```
+app.include_router(QueryRouter, tags=["QueryManager"], prefix="/v1/query")
+```
