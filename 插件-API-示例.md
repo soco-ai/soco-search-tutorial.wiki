@@ -1,7 +1,7 @@
-## 什么是插件（Plugins）
+# 什么是插件（Plugins）
 插件 API 允许您在索引时添加任何其他元信息。 您可以在插件页面的仪表板上创建和修改插件并连接到端点。 使用插件 API，可以对数据进行编码、转换和转换。 SOCO 支持使用 RESTful API 和 GRPC 的 POST 方法
 
-### GRPC
+## GRPC
 GRPC 通常作为构建索引时的插件，当 Soco-search 索引文档时，我们会调用用户通过 UI 定义的 GRPC 端点。
 
 例如，为了使用 soco-search 构建视频搜索，有很多步骤来处理数据：
@@ -12,14 +12,19 @@ GRPC 通常作为构建索引时的插件，当 Soco-search 索引文档时，�
 
 我们可以构建这个复杂的流程作为插件，并 soco-search 中注册插件以备后用。请查看[GRPC 插件的示例](#GRPC-插件的示例)
 
-### RESTful API 
+## RESTful API 
 
 RESTful API 一般用于Query的插件。例如，为了从图像中搜索图像或视频，我们需要使用图像编码器对图像进行编码。 如果我们将图像编码器注册为查询插件，我们可以使用此查询插件对图像进行编码以进行图像搜索.
 
 或者，我们有一些新闻的文字数据，当我们索引这些新闻的时候，我们希望能够通过现有的机器学习模型来添加“情感”或者“话题”的信息。我们可以使用插件功能轻松地将这些模型添加到 _soco-search-worker_ 中，并且这些插件具有高度的灵活性和可定制性。请查看[RESTful API  插件的示例](RESTful-API-插件的示例)
 
+# Plugin的使用流程
+1. [创建Plugin API 端点](#如何创建Plugin-API端点)
+2. 在Dashboard上创建Plugin
+3. 在Mapping信息中添加plugin信息
+4. 在索引时使用对应的Mapping
 
-## 如何创建Plugin API端点
+# 如何创建Plugin API端点
 为了给 Plugin API 构建 GRPC 或 RESTful API 端点，我们需要特定的输入和输出格式， 以下为输入格式的示例。 它应该有一个列表类型的“数据（data）”字段，且列表的每个项目都应该有“值（value）”（“配置”是可选的）
 
 ```
