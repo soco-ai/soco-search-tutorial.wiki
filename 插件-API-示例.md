@@ -20,7 +20,7 @@ RESTful API 一般用于Query的插件。例如，为了从图像中搜索图像
 
 # Plugin的使用流程
 1. [创建Plugin API 端点](#如何创建Plugin-API端点)
-2. 在Dashboard上创建Plugin
+2. [在Dashboard上创建Plugin](https://github.com/soco-ai/soco-search-tutorial/wiki/%E4%BB%AA%E8%A1%A8%E7%9B%98%E5%B7%A5%E5%85%B7-(Dashboard-Add-Ons)#%E5%88%9B%E5%BB%BA%E6%96%B0%E6%8F%92%E4%BB%B6)
 3. 在Mapping信息中添加plugin信息
 4. 在索引时使用对应的Mapping
 
