@@ -22,6 +22,8 @@ RESTful API 一般用于Query的插件。例如，为了从图像中搜索图像
 或者，我们有一些新闻的文字数据，当我们索引这些新闻的时候，我们希望能够通过现有的机器学习模型来添加“情感”或者“话题”的信息。我们可以使用插件功能轻松地将这些模型添加到 _soco-search-worker_ 中，并且这些插件具有高度的灵活性和可定制性。请查看[RESTful API  插件的示例](#restful-api--插件的示例)
 
 # Plugin的使用流程
+
+为了使用插件，您需要通过以下流程进行插件的创建以及调用，您可以点击对应的链接查看详细的流程：
 1. [创建Plugin API 端点](#如何创建Plugin-API端点)
 2. [在Dashboard上创建Plugin](https://github.com/soco-ai/soco-search-tutorial/wiki/%E4%BB%AA%E8%A1%A8%E7%9B%98%E5%B7%A5%E5%85%B7-(Dashboard-Add-Ons)#%E5%88%9B%E5%BB%BA%E6%96%B0%E6%8F%92%E4%BB%B6)
 3. 在Mapping信息中添加plugin信息
