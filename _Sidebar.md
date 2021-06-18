@@ -28,3 +28,4 @@
 
 # 其他
 * [API文档](https://github.com/soco-ai/soco-search-tutorial/wiki/API-%E6%96%87%E6%A1%A3)
+* [常见问题](https://github.com/soco-ai/soco-search-tutorial/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
