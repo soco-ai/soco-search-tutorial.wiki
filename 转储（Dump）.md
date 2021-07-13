@@ -28,5 +28,16 @@ BODY:
 
 * 如果您不指定target_index_id，它会保存“{{index_id}}_dump”作为新的索引id。
 
-# 示例2 转移索引到另一个服务器
+## 示例2 转移索引到另一个服务器
 假设在开发人员在开发服务器上完成索引，想将其部署到产品服务器中。我们可以指定被允许从源服务器访问的目标soco-search-server 和目标 elasticsearch URL。
+
+```
+POST: http://{{soco-search-server}}/v1/index/dump
+BODY: 
+{ 
+  "index_id": "wiki-ver1",           
+  "target_index_id": "wiki-ver1-backup",
+  "target_es_url": "{{target_es_url}}",
+  "target_server_url":"{{target_server_url}}" 
+}
+```
