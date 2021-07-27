@@ -1,4 +1,4 @@
-当我们向ES添加一个文件时，一个字段的大小是有限制的。因此，一个巨大的文本或字符串数据应该被分割成多个小的字段，以便不超过字段的最大长度。我们可以在Soco Search中使用分块法对文档进行分割。我们提供三种类型的分块。"chunk_mode"，"smart_chunk_mode "和 "sentence_answer_mode"。
+当我们向ES添加一个文件时，一个字段的大小是有限制的。因此，一个巨大的文本或字符串数据应该被分割成多个小的字段，以便不超过字段的最大长度。我们可以在Soco Search中使用分块法对文档进行分割。我们提供三种类型的分块。`"chunk_mode"`，`"smart_chunk_mode"`和 `"sentence_answer_mode"`。
 
 ## Chunk Mode（普通分块模式）
 在设置语言、大小和跨度时，需要使用chunk Mode。
