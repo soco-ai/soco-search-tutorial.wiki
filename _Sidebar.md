@@ -13,6 +13,7 @@
 # 数据管理
 * [映射](https://github.com/soco-ai/soco-search-tutorial/wiki/%E6%98%A0%E5%B0%84%EF%BC%88Mapping%EF%BC%89)
 * [映射示例](https://github.com/soco-ai/soco-search-tutorial/wiki/%E6%98%A0%E5%B0%84%E7%A4%BA%E4%BE%8B%EF%BC%88Mapping-Examples%EF%BC%89)
+* [句子分块（Chunking)](https://github.com/soco-ai/soco-search-tutorial/wiki/%E5%88%86%E5%9D%97%EF%BC%88Chunking%EF%BC%89)
 * [插件](https://github.com/soco-ai/soco-search-tutorial/wiki/%E6%8F%92%E4%BB%B6)
 * [插件 API](https://github.com/soco-ai/soco-search-tutorial/wiki/%E6%8F%92%E4%BB%B6-API)
 * [插件 API示例](https://github.com/soco-ai/soco-search-tutorial/wiki/%E6%8F%92%E4%BB%B6-API-%E7%A4%BA%E4%BE%8B)
