@@ -18,15 +18,44 @@ targetFieldName是索引后使用的字段名称。
 ### 类型（type）
 确定目标字段是哪种类型。某些类型具有必须填写的配置
 
-| 类型      | 必须配置 | 样例映射 | 样例数据                                                                                                                                                                                                                                                                                    |
-|------------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----| 
-| [text](###Text)       | lang, [index](####Index)| {    "targetFieldName": "text_bm25",    "type": "text",    "configs": [      {        "key": "index",        "value": "bm25"      },      {        "key": "lang",        "value": "en"      },      {        "key": "chunk_mode",        "value": {"lang":"en","size":4,"stride":2}      }    ]  } | "Joseph Robinette Biden Jr. is an American politician serving as the 46th president of the United States."| 
-| [term_score](###Term_score) | [encoder_id](####encoder_ids)       | {    "targetFieldName": "tss",    "type": "term_score",    "configs": [      {        "key": "encoder_id",        "value": "bert-base-uncase-ti-log-max-320head-snm"      }    ]  }                                                                                                                | {"term1":1, "term2":2,...}|
-| vector     | num_dim          | {    "targetFieldName": "v1",    "type": "vector",    "configs": [      {        "key": "num_dim",        "value": 300      }    ]  }                                                                                                                                                              | [1,2,31,2,3] |
-| keyword    |        -          | {    "targetFieldName": "x",    "type": "keyword" }                                                                                                                                                                                                                                                                                                   | "Pittsburgh"
-| int        |        -          |  {    "targetFieldName": "x",    "type": "int" }                                                                                                                                                                                                                                                                                                  | 1 |
-| float      |        -          |  {    "targetFieldName": "x",    "type": "float" }                                                                                                                                                                                                                                                                                                  | 1.0 |
-| date       |        -          |  {    "targetFieldName": "x",    "type": "date" }                                                                                                                                                                                                                                                                                                  | - |
+
+# Mapping的字段类型
+| 类型          | 描述                                          | 映射范例                                                       | 数据范例       |
+|---------------|-------------------------------------------------------|-----------------------------------------------------------------------|--------------------|
+| keyword       | 结构化字符串字段，或多个字符串组成的数组                               | {type: keyword, normalizer: None}                                                       | sports / ['basketball','football']            |
+| float         | 浮点数                                    | {type: float}                                                         | 1.2                |
+| integer       | 整数数字                                    | {type: intger}                                                        | 1                  |
+| vector        | 密集的向量                                        | {type: vector, num_dim: 123,  **q_processor**: xxx, **model_id**: xxx, **ANN_type**: lsh, L: 10, K: 6}        | [1,2,3]            |
+| term_score    | 稀疏加权向量                              | {type: term_score, **mode**: float,  **q_processor**: xxx, **model_id**: xxx}     | {a: 1.1, b: 2.2}   |
+| text          | 自然语言文字                                 | {type: text, lang: en, index: bm25  **q_processor**: xxx, **processor**: xxx} | I love Paris.      |
+| datetime/date | 日期时间                                              | {type: datetime, format: xxx}                                                      | 20220202T12:30:333 |
+| object        | 只会存储但不会处理的任何对象 | {type: object}                                                        | any JSON dict      |
+| meta          | 该索引的元信息                     | {type: meta, value: {xxx}}                                            | any JSON dict      |
+
+# 不同类型的参数细节
+## vector 
+
+**ANN_type**
+是否使用向量检索加速算法，可选参数有：
+* `None`: 不传ANN_type参数，正常的全库向量检索
+* `lsh`: 使用lsh算法向量检索加速，附带参数 L 和 K， 加大L提高召回率，检索速度变慢，加大K检索速度变快，降低召回率，**可不传**，默认为L=10， k=6
+* `permutation_lsh`： permutation_lsh算法向量检索加速, 附带参数K，加大K提高召回率，检索速度变慢， **可不传**，默认为k=10
+
+
+### keyword 类型参数细节
+
+**normalizer**
+是否对keyword进行特殊处理，可选参数有：
+* `None`: 不传此参数，不进行任何处理
+* `lowercase`: keyword不区分大小写
+
+
+### datetime/date 类型参数细节
+
+**format**
+是否对自定义时间格式，可选参数有：
+* `None`: 不传此参数，使用默认时间格式
+* 自定义时间格式，用||隔开， 如：`yyyy-MM-dd HH:mm:ss||yyyy-MM-dd`
 
 ### 配置（configs）
 除了每种类型的必需配置。您还可以添加自定义配置。有关自定义配置的更多信息将在稍后推出。
